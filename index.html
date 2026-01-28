@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temporizador de Despegue</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <h1>CONTROL DE MISIÓN</h1>
+
+        <div class="screen">
+            <h2 id="time">PREPARADO</h2>
+        </div>
+
+        <button id="startButton">INICIAR DESPEGUE</button>
+
+        <!-- El video está oculto inicialmente y aparece al reproducirse (manejado por evento onplay) -->
+        <video id="video" width="100%" height="auto" style="display:none;" muted playsinline
+            onplay="this.style.display='block'" onended="this.style.display='none'">
+            <source src="video%20cohete/lanzamiento.mp4" type="video/mp4">
+            Tu navegador no soporta el elemento de video.
+        </video>
+    </div>
+
+    <footer class="footer">
+        Desarrollado por Johann Primera | <a href="https://github.com/JohannPrimera" target="_blank">GitHub</a>
+    </footer>
+
+    <script src="index,js"></script>
+</body>
+
+</html>
